@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Nunua Groceries</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body id="contact-page">
+    <header class="header">
+        <div class="topbar container">
+            <a href="index.html" class="logo">Nunua <span>Groceries</span></a>
+            <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <div class="dropdown">
+                    <a href="shop.html" class="dropbtn">Categories</a>
+                    <div class="dropdown-content" id="categories-dropdown">
+                        </div>
+                </div>
+                <a href="wholesale.html">Wholesale</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+            <div class="user-actions" id="user-actions"></div>
+            <button id="cart-btn" class="action-btn" title="View Cart">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+            </button>
+        </div>
+    </header>
+    <main class="container">
+        <h1 class="page-title">Get In Touch</h1>
+        <div class="contact-layout">
+            <div class="contact-form">
+                <h3>Send Us a Message</h3>
+                <p>Have a question or a special request? We'd love to hear from you. Reach out to us via the form below, and we'll get back to you as soon as possible.</p>
+                <form style="margin-top: 30px;">
+                    <div class="form-group"><label for="contactName">Full Name</label><input type="text" id="contactName" required></div>
+                    <div class="form-group"><label for="contactEmail">Email Address</label><input type="email" id="contactEmail" required></div>
+                    <div class="form-group"><label for="contactMessage">Message</label><textarea id="contactMessage" rows="6" style="width: 100%; padding: 12px; border: 1.5px solid var(--input-border); border-radius: 8px; font-size: 1rem;"></textarea></div>
+                    <button type="submit" class="btn-primary" style="margin-top: 10px;">Send Message</button>
+                </form>
+            </div>
+            <div class="contact-info">
+                <h3>Our Location</h3>
+                <p>Find us at our main distribution center in Arusha. We welcome you to visit us during our business hours.</p>
+                <div class="map-placeholder">
+                    Map Placeholder
+                </div>
+                <p style="margin-top: 20px;"><strong>Hours:</strong> Mon - Sat, 8:00 AM - 6:00 PM</p>
+                <p><strong>Phone:</strong> <a href="tel:+255757838722">+255 757 838 722</a></p>
+                <p><strong>Email:</strong> <a href="mailto:info@nunuagroceries.co.tz">info@nunuagroceries.co.tz</a></p>
+            </div>
+        </div>
+    </main>
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div>
+                <h4>Shop</h4>
+                <ul>
+                    <li><a href="shop.html#category-pantry">Pantry</a></li>
+                    <li><a href="shop.html#category-dairy">Dairy & Meat</a></li>
+                    <li><a href="shop.html#category-snacks">Snacks & Beverages</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>About Us</h4>
+                <ul>
+                    <li><a href="about.html">Our Story</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <li><a href="faq.html">FAQ</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Support</h4>
+                <ul>
+                    <li><a href="#">Shipping Policy</a></li>
+                    <li><a href="#">Return Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Follow Us</h4>
+                </div>
+        </div>
+        <div class="container footer-bottom">
+            &copy; 2025 Nunua Groceries. All Rights Reserved.
+        </div>
+    </footer>
+    <script src="database.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>

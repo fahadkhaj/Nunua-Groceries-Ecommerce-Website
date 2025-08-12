@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop All Products | Nunua Groceries</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body id="shop-page">
+
+    <header class="header">
+        <div class="topbar container">
+            <a href="index.html" class="logo">Nunua <span>Groceries</span></a>
+            <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="shop.html">Shop</a>
+                <a href="wholesale.html">Wholesale</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+            <div class="user-actions" id="user-actions"></div>
+            <button id="cart-btn" class="action-btn" title="View Cart">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+            </button>
+        </div>
+    </header>
+
+    <main class="container">
+        <h1 class="page-title">Our Products</h1>
+        <section class="filters-toolbar" style="margin-top: 24px;">
+            <div class="search-bar">
+                <input type="search" id="search-input" placeholder="Search over 3,000 products...">
+            </div>
+            <div class="sort-options">
+                <select id="sort-select" aria-label="Sort products">
+                    <option value="default">Default Sorting</option>
+                    <option value="price-asc">Price: Low to High</option>
+                    <option value="price-desc">Price: High to Low</option>
+                    <option value="name-asc">Name: A-Z</option>
+                </select>
+            </div>
+        </section>
+
+        <div class="category-tabs" id="shop-category-tabs">
+            <button class="active" data-category="all">All</button>
+            <button data-category="pantry">Pantry</button>
+            <button data-category="dairy">Dairy</button>
+            <button data-category="home">Home</button>
+            <button data-category="snacks">Snacks</button>
+            <button data-category="beverages">Beverages</button>
+            <button data-category="personal-care">Personal Care</button>
+        </div>
+
+        <div class="grid" id="shop-products-grid">
+            </div>
+
+        <div class="pagination" id="shop-pagination">
+            </div>
+    </main>
+
+    <aside id="cart-sidebar">
+        <button class="close-btn">&times;</button>
+        <h3>Your Cart</h3>
+        <div id="cart-items"></div>
+        <div id="cart-footer">
+            <div class="summary-item">
+                <span>Total Items:</span>
+                <strong id="cart-total-items">0</strong>
+            </div>
+            <div class="summary-item">
+                <span>Total Price:</span>
+                <strong id="cart-total-price">0/=</strong>
+            </div>
+            <a href="checkout.html" class="checkout-btn">Proceed to Checkout</a>
+        </div>
+    </aside>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div>
+                <h4>Shop</h4>
+                <ul>
+                    <li><a href="shop.html">Pantry</a></li>
+                    <li><a href="shop.html">Dairy & Meat</a></li>
+                    <li><a href="shop.html">Snacks & Beverages</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>About Us</h4>
+                <ul>
+                    <li><a href="about.html">Our Story</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <li><a href="faq.html">FAQ</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Support</h4>
+                <ul>
+                    <li><a href="#">Shipping Policy</a></li>
+                    <li><a href="#">Return Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Follow Us</h4>
+                </div>
+        </div>
+        <div class="container footer-bottom">
+            &copy; 2025 Nunua Groceries. All Rights Reserved.
+        </div>
+    </footer>
+    
+    <script src="database.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
